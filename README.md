@@ -63,7 +63,7 @@
 
 ## Streamlit-приложение
 
-**Ссылка на приложение:** _<вставьте URL из Streamlit Community Cloud>_
+**Ссылка на приложение:** https://car-price-prediction-muzud5urxwpgxxibupsbpj.streamlit.app/
 
 Локальный запуск:
 
